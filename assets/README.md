@@ -1,0 +1,1 @@
+Dia SOS assets folder
